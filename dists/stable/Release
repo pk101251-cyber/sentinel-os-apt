@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 19:37:09 +0000
+Label: SentinelOS
+Origin: SentinelOS
+Suite: stable
+MD5Sum:
+ bcddecffb3c04cf0a5b198d69c4e9fb2             2222 main/binary-amd64/Packages
+ 4406593a352fb8bca941bc634499b0cc             1096 main/binary-amd64/Packages.gz
+SHA1:
+ 3bccfd4357ead3ba37cac60f0473d9829b391585             2222 main/binary-amd64/Packages
+ f4704e0f0f6722587de5caff026d3f8ab813fafc             1096 main/binary-amd64/Packages.gz
+SHA256:
+ 58bf48b0a0275acfda809af1e5c8dce4b544490b75623d450f5ae615e6316f70             2222 main/binary-amd64/Packages
+ ce0e9f63ff8f26535a2f590b7b353e65ad9ae26206052500523f0a6e94d5e890             1096 main/binary-amd64/Packages.gz
+SHA512:
+ 006ebf694c5d5334fcbf8d478fb1f39020086cf02eec46fa9826ea72731b634b943699a2faf4c8ba3fdc625ed2de88386002cb0584d5448e814c7bd3918547b4             2222 main/binary-amd64/Packages
+ aae96301ea3bc175b77e8a303618a150e374f56e90e5f638e964d12e0f3543229e69fd2ac409bd67bdc3b46bad27ed575965de2d81de419b24c0dd9e1a962e56             1096 main/binary-amd64/Packages.gz

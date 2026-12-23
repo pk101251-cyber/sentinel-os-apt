@@ -1,0 +1,49 @@
+Package: sentinel-apps
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: metapackages
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Filename: pool/main/sentinel-apps_0.1.0_all.deb
+Size: 884
+MD5sum: 7bcd8598794dbc0daddaef0a1e2b6463
+SHA1: 8d5ed4087f97b009ec76044ff710f295023c8f21
+SHA256: 9a389fae75996f22376ce463a59ef1f351f9589988d60c509972bffa0744345d
+SHA512: 148bd71b0df86e6165bf0c5ef1117d1c2b88dedeab16297a39b00f246ab3ca10abcc1e0c119bc7928ce0e50536b32239db5a20c51f57b1bc12ad47a14bd10b1e
+Description: Sentinel OS recommended software
+ Metapackage. Later versions list extra software in Depends, so adding a new
+ application to Sentinel OS only needs a new version of this package.
+
+Package: sentinel-core
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: admin
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Filename: pool/main/sentinel-core_0.1.0_all.deb
+Size: 948
+MD5sum: fee6620c82a15d1db8afc49ac4c5e58a
+SHA1: cc6d7c3513e6bd1e9e866216dc6a61f67e5667e9
+SHA256: f6e1b910dba1083a4551faf84c073bcfe864f57800cc4c38fc4b1197db0a220e
+SHA512: aeccb7c0965ab2fd52c05005964eda0e5e4f6a88f21e98c26716f0103ba325bb653081e0804f2efcd06a54ffa4bcb6749c7c7da0fa06e5524a8cb6f4bfc6ddde
+Description: Sentinel OS core (failed-login counter, wipe, PAM profiles)
+ Marker package for the Sentinel OS core. Later versions ship the counter,
+ wipe and PAM scripts. Held back from automatic upgrades: update it only with
+ "sudo sentinel-update core", because it runs as root and controls the wipe.
+
+Package: sentinel-theme
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Filename: pool/main/sentinel-theme_0.1.0_all.deb
+Size: 896
+MD5sum: e9bc92e2d8a9984253efe9fd6e770835
+SHA1: 43d195e085f95e6d11792371dc38f2721b4dc515
+SHA256: fd93eb69ef9c91ff484e8f23a1eea4aa216c6dbda0c7540d7212fd9bf8c6c965
+SHA512: d1f4a3786e8ad193cedc8ba730c6d6dd4f3985cd49c25d86889a14bfcfd1e70e605c4bd722b94fadaf859bd8ce13f2ff4266cc45f859e5c03d2a475af2b1928a
+Description: Sentinel OS look and feel (wallpaper, icons, boot menu theme)
+ Marker package for the Sentinel OS theme. Later versions ship new wallpapers,
+ icons, colours and boot menu themes, so they arrive as a normal system update.
+
