@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 24 Dec 2026 15:51:05 +0000
+Date: Thu, 24 Dec 2026 21:36:43 +0000
 Label: SentinelOS
 Origin: SentinelOS
 Suite: stable
 MD5Sum:
- eeafa20ff9cbca6a007f0e11fc1657b0             5098 main/binary-amd64/Packages
- 680239ee5d4125f33cf55cf85a4ff161             2281 main/binary-amd64/Packages.gz
+ 54e11c86e786aeecfc5dd1e6979f288b             7023 main/binary-amd64/Packages
+ 01cb8e6446e77928d9370574090e2d07             2954 main/binary-amd64/Packages.gz
 SHA1:
- ff898e6566b34f1360b4d0c568f3c076d7a71593             5098 main/binary-amd64/Packages
- 96f8ea2720b60f5fdce8c6b6980161e1405bfcd9             2281 main/binary-amd64/Packages.gz
+ ea3f37c4a3ee8504cccb140c2957b7b665d28307             7023 main/binary-amd64/Packages
+ 88ad2197935052a64c873372f7ca752496f92caa             2954 main/binary-amd64/Packages.gz
 SHA256:
- e38be23444c75962fa3a22d0d6bbdbcc4058cee3eeb7b81f3e25d9b87376e384             5098 main/binary-amd64/Packages
- f1dcd08400a02cede18f2b356ceb11dcf3d1c7e537ad82f54d9bdfa1f386abb2             2281 main/binary-amd64/Packages.gz
+ 51dd4184485588f8f7260b8ad1b058ee161967620222a4a6b287cc81e92c0d9a             7023 main/binary-amd64/Packages
+ 180dbdcb3b15efc82e6f07ad9cf190191a393b95074c1c5a58514ecd3b13d7cb             2954 main/binary-amd64/Packages.gz
 SHA512:
- 96f41a571969fb09f9ad69d3d73920ecb74af26c7ed335b27f4ca2c9db91db9e785d4bb7b235414ca902b867b10abc6749617b39ec20811372da34909237c69f             5098 main/binary-amd64/Packages
- 9c148fa81419eb6b9705c097e4c0f910c5a4f531dc858276c24d28eb79b66e8d48552c0f7ccddbe49769f33fa94ca4467c669921958c7c76ab7a670c7fec1d74             2281 main/binary-amd64/Packages.gz
+ 4ebc4b36299d1e89c68d93fe5441596027a233a59c2b4c3a15ae3a5389a05bfab993a3a459d780c55ff274c9780ef311deb8d052bb41f0a4a1a9c5afacbadde2             7023 main/binary-amd64/Packages
+ 6843420779038e41da57f8140af681b5252e79127509eaca1ed11d0949da748ecd90e3215913436d8f0dacf26486b6462a034176a7bb453f3b0f857b154ea82b             2954 main/binary-amd64/Packages.gz

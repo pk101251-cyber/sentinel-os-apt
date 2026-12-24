@@ -32,6 +32,24 @@ Description: Sentinel OS recommended software
  application to Sentinel OS only needs a new version of this package.
  0.2.0 adds Sentinel VPN Guard.
 
+Package: sentinel-apps
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: metapackages
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Depends: sentinel-vpn-guard (>= 0.2.0), sentinel-update-app (>= 0.3.0)
+Filename: pool/main/sentinel-apps_0.3.0_all.deb
+Size: 952
+MD5sum: 2faddfa51fe4710c8c83bf2041d4da37
+SHA1: 51acbbeaa0196047e9a72bd2e502d128ad674a0c
+SHA256: fcad967437b6ae152c0c9db0be5a577a34a4e4ad7169dd0b43f95558d46e54c8
+SHA512: 15ea65eee0e33dda5b9754f8df701db960989eb00255ddce21cf739d535840b9a1e37ea452bfc2d1cfd80754cd1cff49f321a2411df66e859010ca8fa17afd7c
+Description: Sentinel OS recommended software
+ Metapackage. Later versions list extra software in Depends, so adding a new
+ application to Sentinel OS only needs a new version of this package.
+ 0.2.0 added Sentinel VPN Guard. 0.3.0 adds the Sentinel Update app.
+
 Package: sentinel-core
 Architecture: all
 Version: 0.1.0
@@ -84,6 +102,27 @@ Description: Sentinel OS look and feel (wallpaper, icons, boot menu theme)
  matching wallpaper and a dark login and lock screen. It is applied once at
  the first login after the update; "Sentinel Light theme" in the Start menu
  switches back.
+
+Package: sentinel-update-app
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: admin
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Depends: python3, python3-pyqt6, pkexec | policykit-1, apt, bsdutils, util-linux
+Filename: pool/main/sentinel-update-app_0.3.0_all.deb
+Size: 9404
+MD5sum: c66f3b410305bbcce0597084bd8c6cca
+SHA1: dd25624b6ac5b6bc0af07bb82b7abb357267425a
+SHA256: f1a51fca5277fb968a4c9db93dbba442000843b2322ad8ab64dff82b0212bd4d
+SHA512: e3cc73965fbd78244eb3b1bb62dd4802e45236572a37e74ec8acf1463709f2a45f7620381e3fa54ab4375602a750622891ed85a5207c5d671e22314ae5fdac95
+Description: Sentinel Update (check for and install Sentinel OS updates)
+ Windowed app for Sentinel OS updates: shows what is new for the theme, the
+ apps and the core, installs theme and app updates with one click, updates
+ the core only after a typed confirmation, and fixes a wrong clock (common
+ next to Windows) that would otherwise make every update signature fail.
+ Checks once at login and shows a notification when updates are waiting.
+ It cannot change the update server or the trusted key.
 
 Package: sentinel-vpn-guard
 Architecture: amd64
