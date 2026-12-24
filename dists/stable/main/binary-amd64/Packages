@@ -14,6 +14,24 @@ Description: Sentinel OS recommended software
  Metapackage. Later versions list extra software in Depends, so adding a new
  application to Sentinel OS only needs a new version of this package.
 
+Package: sentinel-apps
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: metapackages
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Depends: sentinel-vpn-guard (>= 0.2.0)
+Filename: pool/main/sentinel-apps_0.2.0_all.deb
+Size: 920
+MD5sum: 82f3bdb9e23cb3197e3fb677078603ac
+SHA1: 4a6ca8c7ea93942540dae7d4e8c178d018498ff0
+SHA256: f76d08df74b543acf255939d879d08c72a94fe1f3236a72eadbed31c9f4eaf98
+SHA512: 6c5b5a261dabca54b2398cfa7cd9ef458f1ccf582f3cfc0b9e1d60b2eb73e8e6768c669dd1d4d33883e43586b03117da810da740424641c61764be5f0aaf4ac4
+Description: Sentinel OS recommended software
+ Metapackage. Later versions list extra software in Depends, so adding a new
+ application to Sentinel OS only needs a new version of this package.
+ 0.2.0 adds Sentinel VPN Guard.
+
 Package: sentinel-core
 Architecture: all
 Version: 0.1.0
@@ -46,4 +64,48 @@ SHA512: d1f4a3786e8ad193cedc8ba730c6d6dd4f3985cd49c25d86889a14bfcfd1e70e605c4bd7
 Description: Sentinel OS look and feel (wallpaper, icons, boot menu theme)
  Marker package for the Sentinel OS theme. Later versions ship new wallpapers,
  icons, colours and boot menu themes, so they arrive as a normal system update.
+
+Package: sentinel-theme
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: x11
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Depends: librsvg2-bin, libkf6config-bin, dbus-bin
+Filename: pool/main/sentinel-theme_0.2.0_all.deb
+Size: 4660
+MD5sum: 167e0fde8427cfbee2518fa876a0cdbd
+SHA1: f4a8a0d7142635fb22e5212fe71d99543ce77cf4
+SHA256: b9235a5c29d01a7efad6248f590b37bedc0f59ad64fa7e4b94df6827326abf20
+SHA512: e4097adecfd7fa96275f2b86cf913cf266d6cdbbc0f0a8e2df3ea51eded64b8532c66e586a67d4d30fcaee9c62952b9de8ad89bc329ace67e465a0b5163afd5d
+Description: Sentinel OS look and feel (wallpaper, icons, boot menu theme)
+ Sentinel OS theme. 0.2.0 adds "Sentinel Glass Dark": a dark colour scheme
+ with a blue-to-purple accent, translucent blurred panels and menus, a
+ matching wallpaper and a dark login and lock screen. It is applied once at
+ the first login after the update; "Sentinel Light theme" in the Start menu
+ switches back.
+
+Package: sentinel-vpn-guard
+Architecture: amd64
+Version: 0.2.0
+Priority: optional
+Section: net
+Maintainer: Sentinel OS <sentinel-os@localhost>
+Depends: wireguard-tools, nftables, network-manager, pkexec | policykit-1, python3, python3-pyqt6, bsdutils
+Filename: pool/main/sentinel-vpn-guard_0.2.0_amd64.deb
+Size: 4427092
+MD5sum: db19e063c14f2c1439d70a92ab3671fe
+SHA1: 226a90143d220870450c0f593b208f45ebcfdc86
+SHA256: 1a873b969688afb303fae0d3d1cb72d42d75e7d732673eb2ee648c4c1f645af2
+SHA512: 04e02eb9f3bccf0ccc298442921080ba732cf4a1e52fd855403bd7475ab39670fd055ca50d41cc14d4b234ae15f9a52fc5ed6318c98175ff3de8522634fa7971
+Description: Sentinel VPN Guard (free Cloudflare WARP VPN with a kill switch)
+ One-button VPN for Sentinel OS. Connects through the free Cloudflare WARP
+ network with an anonymous device registration (no email, no account), or
+ through any WireGuard config you import. The kill switch blocks every
+ connection outside the VPN. WARP encrypts your traffic against the local
+ network and your internet provider; it does not hide you from websites or
+ from Cloudflare.
+ .
+ Includes wgcf (https://github.com/ViRb3/wgcf, MIT licence) for the WARP
+ registration.
 

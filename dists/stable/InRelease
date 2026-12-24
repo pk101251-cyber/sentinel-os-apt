@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 23 Dec 2026 19:37:09 +0000
+Date: Thu, 24 Dec 2026 15:51:05 +0000
 Label: SentinelOS
 Origin: SentinelOS
 Suite: stable
 MD5Sum:
- bcddecffb3c04cf0a5b198d69c4e9fb2             2222 main/binary-amd64/Packages
- 4406593a352fb8bca941bc634499b0cc             1096 main/binary-amd64/Packages.gz
+ eeafa20ff9cbca6a007f0e11fc1657b0             5098 main/binary-amd64/Packages
+ 680239ee5d4125f33cf55cf85a4ff161             2281 main/binary-amd64/Packages.gz
 SHA1:
- 3bccfd4357ead3ba37cac60f0473d9829b391585             2222 main/binary-amd64/Packages
- f4704e0f0f6722587de5caff026d3f8ab813fafc             1096 main/binary-amd64/Packages.gz
+ ff898e6566b34f1360b4d0c568f3c076d7a71593             5098 main/binary-amd64/Packages
+ 96f8ea2720b60f5fdce8c6b6980161e1405bfcd9             2281 main/binary-amd64/Packages.gz
 SHA256:
- 58bf48b0a0275acfda809af1e5c8dce4b544490b75623d450f5ae615e6316f70             2222 main/binary-amd64/Packages
- ce0e9f63ff8f26535a2f590b7b353e65ad9ae26206052500523f0a6e94d5e890             1096 main/binary-amd64/Packages.gz
+ e38be23444c75962fa3a22d0d6bbdbcc4058cee3eeb7b81f3e25d9b87376e384             5098 main/binary-amd64/Packages
+ f1dcd08400a02cede18f2b356ceb11dcf3d1c7e537ad82f54d9bdfa1f386abb2             2281 main/binary-amd64/Packages.gz
 SHA512:
- 006ebf694c5d5334fcbf8d478fb1f39020086cf02eec46fa9826ea72731b634b943699a2faf4c8ba3fdc625ed2de88386002cb0584d5448e814c7bd3918547b4             2222 main/binary-amd64/Packages
- aae96301ea3bc175b77e8a303618a150e374f56e90e5f638e964d12e0f3543229e69fd2ac409bd67bdc3b46bad27ed575965de2d81de419b24c0dd9e1a962e56             1096 main/binary-amd64/Packages.gz
+ 96f41a571969fb09f9ad69d3d73920ecb74af26c7ed335b27f4ca2c9db91db9e785d4bb7b235414ca902b867b10abc6749617b39ec20811372da34909237c69f             5098 main/binary-amd64/Packages
+ 9c148fa81419eb6b9705c097e4c0f910c5a4f531dc858276c24d28eb79b66e8d48552c0f7ccddbe49769f33fa94ca4467c669921958c7c76ab7a670c7fec1d74             2281 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEdMGlJu+kkHWGemG7oDeTxEB5OGQFAmssIuUACgkQoDeTxEB5
-OGQhCw/+K1Isoob9Mmv7ykh4jmRrR6QIa6fxci1Fp6k5z6x7ZZrIsS29ulQ9nVqJ
-orYGzMXhzYc43oisiJs+rPpwxQjYW5X3nJJKT9CcAQ4SiSN9zHcSCmMvRU7O20lM
-DKw3DC2bwMq+yMWM5Gy7/cBzC0CETiSqnUS4z24d9MffYGavKUQyPQUhlhV6FohY
-0cz3huu68Aqphfj+y0wFfRb5YAU3pygJNKrMUesPcy/9DdxtBUlkzPCpIoxCcBh9
-HMG+2kF8H1Dg7DN2DSfQa0xm1qk69O8+tuJPb3WHOtxOnEbR5kSTCfl7sUHYg3mT
-/WDJDmQvuWmW/92ga0L6HZJl6xl/eFUz2fyQsk7XOcJDXfciD7fjvOwVIA4xYZAB
-9/apQlJ6AeG/dcKdGSftDmyaqvvNKM9lPNCsotpYsmODc930x5qQDveqyLoAwqNc
-AnLSTYq3YUYvePwB7CRvo8Oi/GsqJw94H9axeh5pfHyuzpNgdIxsCV6wTlFR7Bbb
-SOxJfcmsE1/xX6rpQA38GQm4VTX8HSj4d49Ux2XzS9YwGNbeVOmnkMWj6of15C+8
-TZWV5LSomZjVylhkwL7dFmnTsyXMUVkiQQpa3Bic+1bTpEdNLIgoSSHDiQ1scF+6
-u5e0G0dkeYnjsJ9LapAGJQ4xtzfjgbm7EGci4s7qM87O1h5sjEI=
-=arGk
+iQIzBAEBCgAdFiEEdMGlJu+kkHWGemG7oDeTxEB5OGQFAmstP2kACgkQoDeTxEB5
+OGSylg/7Brr+r4o4cEq2soqrBazJlJ4PAeDhkI3WjK7xix+WxoFFllWlt9e0lVtt
+szG9WocBGpan/u+GwN16vUYkp/MeoVErQs81jsvzKgXbj2K0DvEboTiB7JSs4QZI
+Cet3P/dSdE0ldZnRKCKBkkUCxbr9rVDg0HIh4gXP9EMhm6sa9/yXigW4GDGmWxfx
+7wAZ2WBQjliWJx3GzuB+UMZbXqfWIORVvwu26iB8dDi6AzgR/+QlU4uXxaQtAEGw
+aRczy/aSAjimx8gbHj6xHUrBO4/GhW3V4DgctIVPf96GjtESuxTgodmvtHIY4aBQ
+1ZzXyHXAxYpyEkclEFPqyV1nsK8x25UbodWqHWzEceVrjXmGHrO0C6dYLAvZnvou
+TcYvmdlugf/heIgZb9HwNrZqGZ3+d67f3M595PM9ltWw/8oqD/lodUZIFNhrwwMb
+Am8r7ncaFPUYwUKYDbjBKTIcsgyJIt4kxfoffFye4Iyor6SvbSoX6jxLFFI9c2NZ
+UGVWNCTNzIXLHN8EXCdUMigFStABfyVDyeKT/GfoAVM9nReEdWd8s603vSjl4kLJ
+rNVJUzfPBIQK6tPHtnilFa6PwFN6LModUNG8IFWqdh5/aqPmcBvTAOUL+e5yD9ie
+rAH8s4hnWvunr2xgXr7nqbDf80XvpjtP4jW4Us1+GGNE+fQ9++c=
+=UQj7
 -----END PGP SIGNATURE-----

@@ -9,5 +9,5 @@ Public key fingerprint (compare before trusting):
 
 Connect an existing Sentinel OS install (one command each):
 
-    wget https://pk101251-cyber.github.io/sentinel-os-apt/sentinel-update.asc
+    /usr/lib/apt/apt-helper download-file https://pk101251-cyber.github.io/sentinel-os-apt/sentinel-update.asc sentinel-update.asc
     sudo sentinel-update configure https://pk101251-cyber.github.io/sentinel-os-apt sentinel-update.asc
